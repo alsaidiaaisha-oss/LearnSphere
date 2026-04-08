@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses</title>
+     <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+    <!----------Css main style  file-->
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+    <!-- ===== Navbar ===== -->
+  <nav class="navbar navbar-expand-lg custom-navbar sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="#">LearnSphere</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="courses.html">Courses</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Instructors</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Contact</a>
+          </li>
+        </ul>
+
+        <button id="dark-mode-toggle" class="btn btn-outline-light me-3">🌙</button>
+        <span class="badge bg-primary p-2" id="enrolled-count">0</span>
+      </div>
+    </div>
+  </nav>
+    <div class="container py-4">
+
+  <h2 class="mb-4">Courses</h2>
+
+  <!--  Search -->
+  <input type="text" id="search" class="form-control mb-3" placeholder="Search courses...">
+
+  <!--  Category -->
+  <div class="mb-3">
+    <button onclick="filterCategory('All')" class="btn btn-outline-primary">All</button>
+    <button onclick="filterCategory('Web Development')" class="btn btn-outline-primary">Web</button>
+    <button onclick="filterCategory('Data Science')" class="btn btn-outline-primary">Data</button>
+    <button onclick="filterCategory('Design')" class="btn btn-outline-primary">Design</button>
+  </div>
+
+  <!--  Level -->
+  <select id="levelFilter" class="form-select mb-3">
+    <option value="All">All Levels</option>
+    <option value="Beginner">Beginner</option>
+    <option value="Intermediate">Intermediate</option>
+    <option value="Advanced">Advanced</option>
+  </select>
+
+  <!-- 🔃 Sort -->
+  <select id="sort" class="form-select mb-3">
+    <option value="">Sort</option>
+    <option value="rating">Rating High</option>
+    <option value="priceLow">Price Low</option>
+    <option value="priceHigh">Price High</option>
+  </select>
+
+  <!-- 📦 Courses -->
+  <div class="row" id="courses-container"></div>
+
+</div>
+ <!-- ===== Footer ===== -->
+  <footer class="py-4 text-center">
+    <div class="container">
+      <p class="mb-2">&copy; 2026 LearnSphere. All rights reserved.</p>
+
+      <div class="mb-3">
+        <input type="email" placeholder="Subscribe to newsletter"
+          id="newsletter-email" class="form-control d-inline-block w-auto">
+        <button id="subscribe-btn" class="btn btn-primary btn-sm">Subscribe</button>
+      </div>
+
+      <div id="subscribe-msg" class="mb-2"></div>
+
+      <div>
+        <a href="#" class="text-white me-2">🐦</a>
+        <a href="#" class="text-white me-2">📘</a>
+        <a href="#" class="text-white">📸</a>
+      </div>
+    </div>
+  </footer>
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     <script src="./JS/darkmode.js"></script>
+
+      <!------Bootsrap file-->
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+    <!--------JS main script file-------------->
+    <script src="./JS/courses.js"></script>
+</body>
+</html>

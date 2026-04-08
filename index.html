@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnSphere</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="./CSS/style.css">
+</head>
+
+<body>
+
+
+ <!-- ===== Navbar ===== -->
+<nav class="navbar navbar-expand-lg custom-navbar sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">LearnSphere</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="courses.html">Courses</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Instructors</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+      </ul>
+
+      <!-- زر Dark Mode واحد لكل الصفحة -->
+      <button id="dark-mode-toggle" class="btn btn-outline-primary me-3">🌙</button>
+
+      <!-- أي عنصر آخر -->
+      <span class="badge bg-primary p-2" id="enrolled-count">0</span>
+    </div>
+  </div>
+</nav>
+
+  <!-- ===== Hero Section ===== -->
+  <header class="hero text-white text-center py-5"
+    style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://source.unsplash.com/1600x600/?education') center/cover no-repeat;">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Learn Without Limits</h1>
+      <p class="lead mb-4">Explore thousands of courses from expert instructors.</p>
+      <a href="courses.html" class="btn btn-primary btn-lg me-2">Browse Courses</a>
+      <a href="#" class="btn btn-outline-light btn-lg">Sign Up Free</a>
+    </div>
+  </header>
+
+  <!-- ===== Stats Section ===== -->
+  <section class="stats py-5">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col-md-4 mb-3">
+          <h2 id="total-courses">0</h2>
+          <p>Total Courses</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h2 id="students-enrolled">0</h2>
+          <p>Students Enrolled</p>
+        </div>
+        <div class="col-md-4 mb-3">
+          <h2 id="total-instructors">0</h2>
+          <p>Instructors</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Featured Courses ===== -->
+  <section class="featured-courses py-5">
+    <div class="container">
+      <h2 class="mb-4">Featured Courses</h2>
+      <div class="row" id="featured-courses-container">
+        <!-- JS will insert courses -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Categories ===== -->
+  <section class="categories py-5 bg-light">
+    <div class="container">
+      <h2 class="mb-4">Categories</h2>
+      <div class="row" id="categories-container">
+        <!-- JS will insert categories -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Testimonials ===== -->
+  <section class="testimonials py-5">
+    <div class="container">
+      <h2 class="mb-4 text-center">What Our Students Say</h2>
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <div class="card p-3 shadow-sm">
+            <p>"This platform changed my career!"</p>
+            <h6>- Student A</h6>
+            <small>Web Development</small>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card p-3 shadow-sm">
+            <p>"Amazing courses and instructors."</p>
+            <h6>- Student B</h6>
+            <small>Data Science</small>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card p-3 shadow-sm">
+            <p>"I love the dashboard and quizzes."</p>
+            <h6>- Student C</h6>
+            <small>Design</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="py-4 text-center">
+    <div class="container">
+      <p class="mb-2">&copy; 2026 LearnSphere. All rights reserved.</p>
+
+      <div class="mb-3">
+        <input type="email" placeholder="Subscribe to newsletter"
+          id="newsletter-email" class="form-control d-inline-block w-auto">
+        <button id="subscribe-btn" class="btn btn-primary btn-sm">Subscribe</button>
+      </div>
+
+      <div id="subscribe-msg" class="mb-2"></div>
+
+      <div>
+        <a href="#" class="text-white me-2">🐦</a>
+        <a href="#" class="text-white me-2">📘</a>
+        <a href="#" class="text-white">📸</a>
+      </div>
+    </div>
+  </footer>
+  <!-- DarkMood -->
+   <script src="./JS/darkmode.js"></script>
+
+  <!-- Bootstrap JS -->
+  <script src="./JS/bootstrap.bundle.min.js"></script>
+
+  <!-- Main JS -->
+  <script src="./JS/main.js"></script>
+
+</body>
+</html>
+

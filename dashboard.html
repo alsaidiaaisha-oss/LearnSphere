@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnSphere Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="./CSS/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container">
+    
+    <a class="navbar-brand" href="#">LearnSphere</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center">
+        
+        <li class="nav-item"> <button id="dark-mode-toggle" class="btn btn-outline-light me-3">🌙</button>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Browse Courses</a>
+        </li>
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<!-- Dashboard Container -->
+<div class="container my-5">
+
+  <!-- Summary Stats -->
+  <div id="dashboard-summary" class="row mb-4"></div>
+
+  <!-- Enrolled Courses Cards -->
+  <div id="dashboard-cards" class="row g-4"></div>
+
+  <!-- Empty State -->
+  <div id="empty-state" class="text-center mt-5 d-none">
+    <h4>You haven't enrolled in any courses yet.</h4>
+    <button class="btn btn-primary mt-3" onclick="enrollAll()">Enroll Sample Courses</button>
+  </div>
+
+</div>
+
+<!-- Quiz Modal -->
+<div class="modal fade" id="quizModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="quizTitle"></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body" id="quizBody"></div>
+      <div class="modal-footer">
+        <button class="btn btn-success" id="submitQuizBtn">Submit Quiz</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="./JS/darkmode.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./JS/dashboard.js"></script>
+</body>
+</html>

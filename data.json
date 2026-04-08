@@ -1,0 +1,174 @@
+{
+  "stats": {
+    "totalCourses": 8,
+    "studentsEnrolled": 20535,
+    "instructors": 8
+  },
+  "courses": [
+    {
+      "id": 1,
+      "title": "HTML & CSS Fundamentals",
+      "category": "Web Development",
+      "instructor": "Sara Al-Rashidi",
+      "rating": 4.8,
+      "duration": "12h 30m",
+      "level": "Beginner",
+      "available": true,
+      "price": 50,
+      "studentsCount": 1200,
+      "topics": ["HTML Basics", "CSS Basics", "Responsive Design"],
+      "quiz": [
+        {
+          "question": "What does HTML stand for?",
+          "options": ["Hyper Text Markup Language", "High Text Markup Language", "Hyperlinks Text Mark Language", "Home Tool Markup Language"],
+          "answer": "Hyper Text Markup Language"
+        },
+        {
+          "question": "CSS is used for?",
+          "options": ["Structure", "Styling", "Database", "Logic"],
+          "answer": "Styling"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Bootstrap 5 — Responsive Layouts",
+      "category": "Web Development",
+      "instructor": "Omar Khalil",
+      "rating": 4.6,
+      "duration": "8h 45m",
+      "level": "Beginner",
+      "available": true,
+       "price": 50,
+      "studentsCount": 1200,
+      "topics": ["Grid System", "Components", "Utilities"],
+      "quiz": [
+        {
+          "question": "Bootstrap is based on which CSS framework?",
+          "options": ["HTML", "CSS", "JS", "None"],
+          "answer": "CSS"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "JavaScript ES6+ — From Zero to DOM",
+      "category": "Web Development",
+      "instructor": "Layla Mansour",
+      "rating": 4.9,
+      "duration": "22h 00m",
+      "level": "Intermediate",
+      "available": true,
+       "price": 50,
+      "studentsCount": 1200,
+      "topics": ["Variables", "Functions", "DOM Manipulation"],
+      "quiz": [
+        {
+          "question": "Which keyword is used to declare a variable in ES6?",
+          "options": ["var", "let", "const", "All of the above"],
+          "answer": "All of the above"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "TypeScript Essentials",
+      "category": "Web Development",
+      "instructor": "Faris Al-Siyabi",
+      "rating": 4.7,
+      "duration": "10h 15m",
+      "level": "Intermediate",
+      "available": true,
+       "price": 50,
+      "studentsCount": 1200,
+      "topics": ["Types", "Interfaces", "Classes"],
+      "quiz": [
+        {
+          "question": "TypeScript is a superset of?",
+          "options": ["Java", "C#", "JavaScript", "Python"],
+          "answer": "JavaScript"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Angular 16 — Complete Guide",
+      "category": "Web Development",
+      "instructor": "Nadia Hassan",
+      "rating": 4.9,
+      "duration": "28h 00m",
+      "level": "Advanced",
+      "available": true,
+       "price": 50,
+      "studentsCount": 1200,
+      "topics": ["Components", "Services", "Routing"],
+      "quiz": [
+        {
+          "question": "Angular uses which language primarily?",
+          "options": ["JavaScript", "TypeScript", "Python", "Java"],
+          "answer": "TypeScript"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "UI/UX Design Fundamentals",
+      "category": "Design",
+      "instructor": "Amina Qasim",
+      "rating": 4.5,
+      "duration": "9h 00m",
+      "level": "Beginner",
+      "available": true,
+       "price": 50,
+      "studentsCount": 1200,
+      "topics": ["Wireframes", "Prototyping", "User Testing"],
+      "quiz": [
+        {
+          "question": "UI stands for?",
+          "options": ["User Interface", "Unique Interaction", "Universal Input", "User Input"],
+          "answer": "User Interface"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Python for Data Science",
+      "category": "Data Science",
+      "instructor": "Khalid Al-Farsi",
+      "rating": 4.7,
+      "duration": "18h 30m",
+      "level": "Intermediate",
+      "available": true,
+       "price": 50,
+      "studentsCount": 1200,
+      "topics": ["Python Basics", "Pandas", "Data Visualization"],
+      "quiz": [
+        {
+          "question": "Which library is used for data analysis?",
+          "options": ["NumPy", "Pandas", "Matplotlib", "All of the above"],
+          "answer": "All of the above"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Ethical Hacking & Network Security",
+      "category": "Cybersecurity",
+      "instructor": "Yousef Al-Balushi",
+      "rating": 4.8,
+      "duration": "24h 00m",
+      "level": "Advanced",
+      "available": false,
+       "price": 50,
+      "studentsCount": 1200,
+      "topics": ["Ethical Hacking", "Network Security", "Penetration Testing"],
+      "quiz": [
+        {
+          "question": "What is the first step in ethical hacking?",
+          "options": ["Scanning", "Reconnaissance", "Exploitation", "Reporting"],
+          "answer": "Reconnaissance"
+        }
+      ]
+    }
+  ]
+}
